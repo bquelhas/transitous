@@ -174,7 +174,7 @@
             "type": "mobility-database",
             "mdb-id": "mdb-2408"
         },
-               {
+        {
             "name": "Metro-Mondego-Metrobus",
             "type": "http",
             "url": "https://bquelhas.github.io/brutemaps-data/gtfs/metro-mondego/metro-mondego.zip",
@@ -200,6 +200,11 @@
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
             }
+        },
+        {
+            "name": "SMTUC",
+            "type": "mobility-database",
+            "mdb-id": "mdb-2851"
         }
     ]
 }
