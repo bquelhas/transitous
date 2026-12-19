@@ -174,7 +174,7 @@
             "type": "mobility-database",
             "mdb-id": "mdb-2408"
         },
-               {
+        {
             "name": "Metro-Mondego-Metrobus",
             "type": "http",
             "url": "https://bquelhas.github.io/brutemaps-data/gtfs/metro-mondego/metro-mondego.zip",
@@ -196,6 +196,15 @@
             "name": "Unir-AMP",
             "type": "http",
             "url": "https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
+            }
+        },
+        {
+            "name": "CIM-Cavado-L1",
+            "type": "http",
+            "url": "https://bquelhas.github.io/brutemaps-data/gtfs/cim-cavado-1/cim-cavado-1.zip",
             "license": {
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
